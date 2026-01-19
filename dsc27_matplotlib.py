@@ -1,0 +1,27 @@
+import matplotlib.pyplot as plt
+import numpy as np
+x=np.array([0,6])
+y=np.array([2,3])
+plt.plot(x,y,color="blue",linestyle="-.",linewidth="10",marker="x",markersize='20',alpha=0.8,label="Yippee")
+plt.xlabel("Y")
+plt.ylabel("X")
+plt.title("Yay")
+plt.legend()
+plt.grid(True)
+plt.show()
+studentname=["Prancy","Dancy","Jumpy","Smartsy","Clownsy","Frowny"]
+studentmarks=[65,65,80,30,110,90]
+plt.plot(studentname,studentmarks)
+plt.xlabel("Name")
+plt.ylabel("Marks")
+plt.title("Exams")
+plt.legend()
+plt.grid(True)
+plt.show()
+plt.bar(studentname,studentmarks)
+plt.xlabel("Name")
+plt.ylabel("Marks")
+plt.title("Exams")
+plt.legend()
+plt.grid(True)
+plt.show()
